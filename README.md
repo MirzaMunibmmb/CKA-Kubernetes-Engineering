@@ -27,18 +27,18 @@ This repository documents my practical journey towards becoming a Certified Kube
 
 ## 📚 Learning Progress
 
-| Topic | Status |
-|---|---|
-| Kubernetes Architecture | In Progress |
-| Pods | Pending |
-| ReplicaSets | Pending |
-| Deployments | Pending |
-| Services | Pending |
-| ConfigMaps & Secrets | Pending |
-| Storage | Pending |
-| Networking | Pending |
-| RBAC | Pending |
-| Troubleshooting | Pending |
+| Topic |
+|---|
+| Kubernetes Architecture 
+| Pods |
+| ReplicaSets |
+| Deployments | 
+| Services | 
+| ConfigMaps & Secrets | 
+| Storage | 
+| Networking | 
+| RBAC | 
+| Troubleshooting | 
 
 ## 🧪 Hands-on Labs
 
